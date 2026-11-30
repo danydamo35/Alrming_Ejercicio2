@@ -1,0 +1,156 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: DigitalAlarm1
+  Id: g=de2f657c7f1b8fa794547b9ef17869dd
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=5c8fa42d7e8a3d312fb9aa727c9178c6
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=40b21d957de7a89a181f689cd5743599
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=14d25d69a3f3db751b6de4869803e27e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Motor1Alarm"
+      Children:
+      - Name: Mode
+        Id: g=7dd1ddd18c49a456702d3fc1d7928cbb
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=c51d4d6d723c166665630feebf30a14e
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=8;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=5495e6580fa82e6ef0ea8befe1c492da
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Motor1 Alarm"}
+  - Name: AutoConfirm
+    Id: g=6c463818c35fde4005dd072a37b8e834
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+- Name: AnalogAlarm
+  Id: g=1bafa363c920ff3bd8a3a9883eb63936
+  Type: ExclusiveLevelAlarmController
+  Children:
+  - Name: InputValue
+    Id: g=84a70b13e1fe7bb15a0a7e7a65327362
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=a610e04f18d8b200e10a7f28f2cd1582
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Temperature"
+      Children:
+      - Name: Mode
+        Id: g=84076df177de93d40dd32e40e0101356
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=1f9b626d46e558fefe238c2efddc35d5
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=8;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=8;i=154
+    Direction: Forward
+  - Name: HighLimit
+    Id: g=2aad583a90f75a0ac63932bc569a42b4
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 80.0
+  - Name: Message
+    Id: g=dd36a04dd81365007b4d6f03ead1870b
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: HighStateMessage
+      Id: g=931c4f6f8b6b19073c49e6ac0582f442
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Temperature is High"}
+  - Name: AutoConfirm
+    Id: g=9fbc530f6a75643327f53fd59ce32bd1
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
